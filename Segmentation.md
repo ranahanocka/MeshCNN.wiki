@@ -22,3 +22,15 @@ can have either the pink or yellow label, since it is between both of the segmen
 Each mesh is simplified to roughly the same number of edges, then new ground-truth segmentation files for the low resolution meshes (eseg) are generated from the original high resolution segmentation files. The seseg can be generated from the new eseg files.
 
 **scripts to do this coming soon**
+
+### Update
+Since I didn't find the time to clean up the code yet, I am posting a [Dropbox Link](https://www.dropbox.com/sh/kfvs9nmuvw2se7j/AACNsOpKk7DUHLheQso0MXqIa?dl=0) to the disorganized version of the code which does this.
+
+Basically, you need to run "edge_seg.m" , but also add the folder to your matlab path (i.e.,  addpath(genpath('path/to/edge_seg')))
+
+Now note that, this function expects 2 inputs (mdir, and edir), and i'm attaching the two directories I used from human_seg so you can run an example:
+
+mdir = '/path/to/meshes';
+edir = '/path/to/bl_1500';
+
+and then edge_seg(mdir, edir) should work.
