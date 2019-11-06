@@ -7,3 +7,5 @@ Welcome to the MeshCNN wiki!
 * [Data Processing](https://github.com/ranahanocka/MeshCNN/wiki/Data-Processing)
 
 * [Segmentation](https://github.com/ranahanocka/MeshCNN/wiki/Segmentation)
+
+* [Code Options](https://github.com/ranahanocka/MeshCNN/wiki/Code-Options) (read if running on different datasets from this repo!)
