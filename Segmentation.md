@@ -21,7 +21,7 @@ can have either the pink or yellow label, since it is between both of the segmen
 # Preparing a Different Segmentation Dataset
 Each mesh is simplified to roughly the same number of edges, then new ground-truth segmentation files for the low resolution meshes (eseg) are generated from the original high resolution segmentation files. The seseg can be generated from the new eseg files.
 
-### Update
+### Code
 Since I didn't find the time to clean up the code yet, I am posting a [Dropbox Link](https://www.dropbox.com/sh/kfvs9nmuvw2se7j/AACNsOpKk7DUHLheQso0MXqIa?dl=0) to the disorganized version of the code which does this.
 
 Basically, you need to run "edge_seg.m" , but also add the folder to your matlab path (i.e.,  addpath(genpath('path/to/edge_seg')))
