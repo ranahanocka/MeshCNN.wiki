@@ -9,3 +9,6 @@ Welcome to the MeshCNN wiki!
 * [Segmentation](https://github.com/ranahanocka/MeshCNN/wiki/Segmentation)
 
 * [Code Options](https://github.com/ranahanocka/MeshCNN/wiki/Code-Options) (read if running on different datasets from this repo!)
+
+# Misc
+* If you want to use MeshCNN for regression tasks, please note that there is an unnecessary ReLU at the end of the segmentation network. While this doesn't seem to make much of a difference for the segmentation task, it will hurt performance in regression (only predict positive values) if it is not removed.
