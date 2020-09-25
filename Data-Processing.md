@@ -11,4 +11,4 @@ I suggest simplifying all your meshes to roughly the same number of faces. It is
 where `num_faces` is the target number of faces.
 
 # Non-manifold inputs
-I highly recommend using the following software: [Manifold](https://github.com/hjwdzh/Manifold). It creates a manifold watertight output for "bad" triangle mesh inputs (e.g., polygon soups, etc)
+MeshCNN supports manifold triangle meshes. I highly recommend using the following software: [Manifold](https://github.com/hjwdzh/Manifold) to make your meshes Manifold. It takes a "bad" triangle mesh as input (e.g., polygon soups, etc) and outputs a manifold watertight mesh
