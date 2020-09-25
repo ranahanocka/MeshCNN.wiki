@@ -12,3 +12,4 @@ Welcome to the MeshCNN wiki!
 
 # Misc
 * If you want to use MeshCNN for regression tasks, please note that there is an unnecessary ReLU at the end of the segmentation network. While this doesn't seem to make much of a difference for the segmentation task, it will hurt performance in regression (only predict positive values) if it is not removed.
+* If you want an example of using MeshCNN for regression, take a look at our follow-up work: [Point2Mesh](https://ranahanocka.github.io/point2mesh/)
