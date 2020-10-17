@@ -24,7 +24,7 @@ Each mesh is simplified to roughly the same number of edges, then new ground-tru
 ### Code
 Since I didn't find the time to clean up the code yet, I am posting a [Dropbox Link](https://www.dropbox.com/sh/l6yoj0sv8j07dn3/AADv3Wr1C-DNkLjytxwqNZ9Ca?dl=0) to the disorganized version of the code which does this.
 
-Basically, you need to run "edge_seg.m" , but also add the folder to your matlab path (i.e.,  addpath(genpath('path/to/edge_seg')))
+Basically, you need to run "edge_seg.m" , but also add the folder to your matlab path (i.e.,  addpath(genpath('path/to/edge_seg'))
 
 Now note that, this function expects 2 inputs (mdir, and edir), and i'm attaching the two directories I used from human_seg so you can run an example:
 
